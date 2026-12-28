@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Rakesh%20Kumar&fontSize=48&fontColor=C9A9FF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20MERN%20Developer&descAlignY=58&descSize=20" width="100%"/>
+<img alt="Rakesh Kumar — Full Stack MERN Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=Rakesh%20Kumar&fontSize=48&fontColor=C9A9FF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20MERN%20Developer&descAlignY=58&descSize=20" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;Building+Real-World+Web+Applications;B.Tech+CSE+%40+Parul+University;Open+to+Full+Stack+%2F+Backend+Roles" alt="Typing SVG" />
 
@@ -214,10 +214,10 @@ Built a role-aware **Employee Management System** that replaced spreadsheet-base
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=rakeshkumar0804&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9C9C9" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=rakeshkumar0804&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
+<img alt="GitHub stats for rakeshkumar0804" src="https://github-readme-stats-fast.vercel.app/api?username=rakeshkumar0804&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9C9C9" width="49%"/>
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=rakeshkumar0804&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%"/>
 
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rakeshkumar0804&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9C9C9" width="49%"/>
+<img alt="Most used languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rakeshkumar0804&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9C9C9" width="49%"/>
 
 </div>
 
@@ -227,7 +227,7 @@ Built a role-aware **Employee Management System** that replaced spreadsheet-base
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph-phi-ecru.vercel.app/graph?username=rakeshkumar0804&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9A9FF" width="95%"/>
+<img alt="Contribution activity graph" src="https://github-readme-activity-graph-phi-ecru.vercel.app/graph?username=rakeshkumar0804&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9A9FF" width="95%"/>
 
 </div>
 
@@ -237,7 +237,7 @@ Built a role-aware **Employee Management System** that replaced spreadsheet-base
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rakeshkumar0804/rakeshkumar0804/output/github-contribution-grid-snake-dark.svg" width="95%"/>
+<img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rakeshkumar0804/rakeshkumar0804/output/github-contribution-grid-snake-dark.svg" width="95%"/>
 
 </div>
 
@@ -295,6 +295,6 @@ Wanna collaborate? Bring coffee, I'll bring the code. ☕
 
 "Code is the closest thing we have to magic — write it with intent."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=120&section=footer" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=120&section=footer" width="100%"/>
 
 </div>
