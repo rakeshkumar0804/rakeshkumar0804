@@ -29,7 +29,7 @@
 
 ### 🟣 About Me
 
-I'm a **Software Developer** specializing in **Full-Stack & Backend Systems**, and a recent **B.Tech CSE graduate from Parul University, Vadodara, Gujarat (May 2026)**. Originally from Gurugram, Haryana, I currently reside there. I focus on building production-grade systems — from deterministic AI-assisted engines to real-time collaborative tools — with an emphasis on clean architecture, correctness under load, and shipping things that actually work end-to-end rather than just tutorial clones.
+I'm a **Software Developer** specializing in **Full-Stack & Backend Systems**, and a recent **B.Tech CSE graduate from Parul University, Vadodara, Gujarat (May 2026)**. Originally from Gurugram, Haryana, I currently reside there. I focus on building production-grade systems — from deterministic AI-assisted engines to real-time collaborative tools — with an emphasis on clean architecture, correctness under load, and shipping things that actually work end-to-end rather than just tutorial clones. My current flagship build is **NBS: Nine Blocks Silent**, a tactical FPS that runs entirely in the browser.
 
 **💼 Open To:** Software Developer • Full Stack Developer • Backend Developer (Node.js/FastAPI) roles (Fresher, Delhi NCR / Remote)
 
@@ -48,10 +48,39 @@ I'm a **Software Developer** specializing in **Full-Stack & Backend Systems**, a
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
 
 ---
 
 ### 🟣 Featured Projects
+
+<details open>
+<summary><b>🎯 NBS: Nine Blocks Silent — Browser Tactical FPS</b></summary>
+<br/>
+
+[![Play NBS](https://img.shields.io/badge/▶_Play_NBS-Live_in_Browser-E8590C?style=for-the-badge)](https://rakeshkumar0804.github.io/NBS/)
+[![NBS Website](https://img.shields.io/badge/NBS-Website-24243E?style=for-the-badge)](https://rakeshkumar0804.github.io/NBS/site/)
+![Tests](https://img.shields.io/badge/Tests-397_passing-2F9E44?style=for-the-badge)
+![Three.js](https://img.shields.io/badge/Three.js-WebGL_2-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+A single-player tactical FPS that runs entirely in the browser — no download, no sign-up. Custom combat simulation, five battlegrounds plus the Green Hollow duel arena, a four-chapter story campaign, endless modes, and a 1v1 Duel mode against an elite AI.
+
+[![NBS — District 09 combat](https://raw.githubusercontent.com/rakeshkumar0804/NBS/main/docs/screenshots/combat.svg)](https://rakeshkumar0804.github.io/NBS/)
+
+| Aspect | Detail |
+|---|---|
+| **Stack** | Plain JavaScript ES modules (no framework, no bundler, no build step), Three.js / WebGL 2, Web Audio API (all sound synthesized at runtime), GitHub Pages |
+| **Core Feature** | Gameplay simulation separated from rendering, so navigation, combat, objectives and progression run headlessly under Node for testing |
+| **Hard Problems** | Weapon viewmodel rendered in its own overlay scene so it cannot clip into walls; ADS zoom applied to the world camera only, not the gun; enemy perception with vision, gunshot and footstep hearing |
+| **Tests** | 397 passing automated tests plus a source check |
+| **Status** | Live — solo vs AI, multiplayer with friends being worked on |
+| **Play** | [rakeshkumar0804.github.io/NBS](https://rakeshkumar0804.github.io/NBS/) |
+| **Website** | [rakeshkumar0804.github.io/NBS/site](https://rakeshkumar0804.github.io/NBS/site/) |
+| **Repository** | [GitHub](https://github.com/rakeshkumar0804/NBS) |
+
+</details>
 
 <details >
 <summary><b>🔍 TRACE — Temporal Root-cause Analysis & Causal Engine</b></summary>
@@ -172,7 +201,7 @@ Built a role-aware **Employee Management System** that replaced spreadsheet-base
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-165%2B%20Solved-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-175%2B%20Solved-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Rakesh__Kumar_/)
 [![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-4C1D95?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/)
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-7C3AED?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-Profile-24243E?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com/)
@@ -223,8 +252,10 @@ Learning:
   - Distributed systems & scalable backend architecture
   - Advanced testing practices (Pytest) for production-grade systems
 Building:
+  - NBS: Nine Blocks Silent — browser tactical FPS (multiplayer with friends being worked on)
   - Expanding TRACE with multi-incident correlation
 Shipped:
+  - NBS: Nine Blocks Silent — live browser FPS, 397 automated tests
   - TRACE — Root-cause analysis engine
   - CHRONOS — Constraint-based scheduling engine
   - SyncPad — Real-time collaborative code editor
