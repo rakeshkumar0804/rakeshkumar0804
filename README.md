@@ -74,6 +74,8 @@ A single-player tactical FPS that runs entirely in the browser — no download, 
 | **Stack** | Plain JavaScript ES modules (no framework, no bundler, no build step), Three.js / WebGL 2, Web Audio API (all sound synthesized at runtime), GitHub Pages |
 | **Core Feature** | Gameplay simulation separated from rendering, so navigation, combat, objectives and progression run headlessly under Node for testing |
 | **Hard Problems** | Weapon viewmodel rendered in its own overlay scene so it cannot clip into walls; ADS zoom applied to the world camera only, not the gun; enemy perception with vision, gunshot and footstep hearing |
+| **Modes** | Four-chapter story campaign, Missions, Endless / Daily / Wave, and 1v1 Duel vs AI on Green Hollow |
+| **Controls** | Keyboard + mouse (custom keybinds), or touch stick/buttons with optional gyro aim on phones |
 | **Tests** | 504 passing automated tests plus a source check |
 | **Status** | Live — solo vs AI, multiplayer with friends being worked on |
 | **Play** | [rakeshkumar0804.github.io/NBS](https://rakeshkumar0804.github.io/NBS/) |
