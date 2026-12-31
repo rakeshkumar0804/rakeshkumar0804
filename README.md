@@ -62,7 +62,7 @@ I'm a **Software Developer** specializing in **Full-Stack & Backend Systems**, a
 
 [![Play NBS](https://img.shields.io/badge/▶_Play_NBS-Live_in_Browser-E8590C?style=for-the-badge)](https://rakeshkumar0804.github.io/NBS/)
 [![NBS Website](https://img.shields.io/badge/NBS-Website-24243E?style=for-the-badge)](https://rakeshkumar0804.github.io/NBS/site/)
-![Tests](https://img.shields.io/badge/Tests-504_passing-2F9E44?style=for-the-badge)
+![Tests](https://img.shields.io/badge/Tests-518_passing-2F9E44?style=for-the-badge)
 ![Three.js](https://img.shields.io/badge/Three.js-WebGL_2-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 A single-player tactical FPS that runs entirely in the browser — no download, no sign-up. Custom combat simulation, five battlegrounds plus the Green Hollow duel arena, a four-chapter story campaign, endless modes, five playable characters (Operator, WREN, HUSH, VOLT, BRICK), Substation Live Grid with breakers, an electric floor and a once-a-match blackout, and a 1v1 Duel mode against an elite AI.
@@ -76,7 +76,7 @@ A single-player tactical FPS that runs entirely in the browser — no download, 
 | **Hard Problems** | Weapon viewmodel rendered in its own overlay scene so it cannot clip into walls; ADS zoom applied to the world camera only, not the gun; enemy perception with vision, gunshot and footstep hearing |
 | **Modes** | Four-chapter story campaign, Missions, Endless / Daily / Wave, and 1v1 Duel vs AI on Green Hollow |
 | **Controls** | Keyboard + mouse (custom keybinds), or touch stick/buttons with optional gyro aim on phones |
-| **Tests** | 504 passing automated tests plus a source check |
+| **Tests** | 518 passing automated tests plus a source check |
 | **Status** | Live — solo vs AI, multiplayer with friends being worked on |
 | **Play** | [rakeshkumar0804.github.io/NBS](https://rakeshkumar0804.github.io/NBS/) |
 | **Website** | [rakeshkumar0804.github.io/NBS/site](https://rakeshkumar0804.github.io/NBS/site/) |
@@ -257,7 +257,7 @@ Building:
   - NBS: Nine Blocks Silent — browser tactical FPS (multiplayer with friends being worked on)
   - Expanding TRACE with multi-incident correlation
 Shipped:
-  - NBS: Nine Blocks Silent — live browser FPS, 504 automated tests
+  - NBS: Nine Blocks Silent — live browser FPS, 518 automated tests
   - TRACE — Root-cause analysis engine
   - CHRONOS — Constraint-based scheduling engine
   - SyncPad — Real-time collaborative code editor
