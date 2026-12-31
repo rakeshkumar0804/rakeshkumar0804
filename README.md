@@ -202,9 +202,9 @@ Built a role-aware **Employee Management System** that replaced spreadsheet-base
 <div align="center">
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-175%2B%20Solved-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Rakesh__Kumar_/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-4C1D95?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://geeksforgeeks.org/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-7C3AED?style=for-the-badge&logo=hackerrank&logoColor=white)](https://hackerrank.com/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-24243E?style=for-the-badge&logo=codechef&logoColor=white)](https://codechef.com/)
+![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-4C1D95?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
+![HackerRank](https://img.shields.io/badge/HackerRank-Profile-7C3AED?style=for-the-badge&logo=hackerrank&logoColor=white)
+![CodeChef](https://img.shields.io/badge/CodeChef-Profile-24243E?style=for-the-badge&logo=codechef&logoColor=white)
 
 </div>
 
